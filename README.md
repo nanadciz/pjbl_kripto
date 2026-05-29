@@ -22,7 +22,7 @@ Aplikasi berbasis web sederhana yang dibuat untuk memenuhi tugas UTS mata kuliah
    * Fitur tanda tangan digital untuk menjamin keaslian dokumen/pesan. Menyediakan fungsi *Sign* untuk membuat tanda tangan digital berbasis *Private Key* dan fungsi *Verify* untuk memvalidasi keaslian dokumen menggunakan *Public Key*.
   
  
-  ##👤 Author
+  ## 👤 Author
 Nama: Nada Nurramadhani Rosmita
 NIM: 252220058 (Alih Jenjang)
 Kelas: 41
